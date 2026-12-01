@@ -1,0 +1,45 @@
+{
+ "runtime_s": 178.4,
+ "dnn": [
+  {
+   "alpha": 1.0,
+   "best_val_loss": 0.020349061116576195,
+   "test_mse": 0.029691411182284355,
+   "weighted_loss": true,
+   "epochs_run": 19,
+   "n_train": 86400,
+   "n_val": 10800,
+   "n_test": 10800
+  },
+  {
+   "alpha": 0.9,
+   "best_val_loss": 0.013718342408537865,
+   "test_mse": 0.027812842279672623,
+   "weighted_loss": true,
+   "epochs_run": 16,
+   "n_train": 86400,
+   "n_val": 10800,
+   "n_test": 10800
+  },
+  {
+   "alpha": 0.8,
+   "best_val_loss": 0.008167010731995106,
+   "test_mse": 0.022305676713585854,
+   "weighted_loss": true,
+   "epochs_run": 14,
+   "n_train": 86400,
+   "n_val": 10800,
+   "n_test": 10800
+  },
+  {
+   "alpha": 0.7,
+   "best_val_loss": 0.0084372628480196,
+   "test_mse": 0.021828092634677887,
+   "weighted_loss": true,
+   "epochs_run": 13,
+   "n_train": 86400,
+   "n_val": 10800,
+   "n_test": 10800
+  }
+ ]
+}

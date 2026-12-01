@@ -1,0 +1,55 @@
+[1/8] ICI, correlation (eq. 10) and spectrum
+[2/8] SER of OFDM vs SEFDM (perfect CSI)
+[3/8] DNN channel estimators, one per alpha
+  alpha 1.0: 19 epochs, held-out test MSE 0.02969
+  alpha 0.9: 16 epochs, held-out test MSE 0.02781
+  alpha 0.8: 14 epochs, held-out test MSE 0.02231
+  alpha 0.7: 13 epochs, held-out test MSE 0.02183
+[4/8] Channel-estimation NMSE with and without DL
+[5/8] Detected-symbol MSE without DL
+[6/8] Spectral efficiency
+[7/8] mMIMO ZF beamforming and dynamic VQ codebook
+[8/8] Algorithm 1 closed-loop adaptive selection
+  SNR  0 dB | OFDM, fixed QPSK                               SE 1.511 goodput 0.878 SER 4.19e-01 outage 0.000 below-theta 0.000
+  SNR  0 dB | OFDM, adaptive M (DNN CSI)                     SE 1.511 goodput 0.878 SER 4.19e-01 outage 0.000 below-theta 0.999
+  SNR  0 dB | Joint alpha/M, conventional MMSE CSI (W/O DL)  SE 1.511 goodput 0.881 SER 4.17e-01 outage 0.000 below-theta 1.000
+  SNR  0 dB | Joint alpha/M, DNN CSI + VQ (proposed)         SE 1.511 goodput 0.878 SER 4.19e-01 outage 0.000 below-theta 0.999
+  SNR  0 dB | Joint alpha/M, model-aware LMMSE CSI + VQ      SE 1.511 goodput 0.881 SER 4.17e-01 outage 0.000 below-theta 1.000
+  SNR  0 dB | Joint alpha/M, perfect CSI (reference)         SE 1.511 goodput 0.933 SER 3.83e-01 outage 0.000 below-theta 0.998
+  SNR  5 dB | OFDM, fixed QPSK                               SE 1.511 goodput 1.150 SER 2.39e-01 outage 0.000 below-theta 0.000
+  SNR  5 dB | OFDM, adaptive M (DNN CSI)                     SE 1.512 goodput 1.150 SER 2.39e-01 outage 0.000 below-theta 0.938
+  SNR  5 dB | Joint alpha/M, conventional MMSE CSI (W/O DL)  SE 1.515 goodput 1.154 SER 2.39e-01 outage 0.000 below-theta 0.941
+  SNR  5 dB | Joint alpha/M, DNN CSI + VQ (proposed)         SE 1.515 goodput 1.153 SER 2.40e-01 outage 0.000 below-theta 0.938
+  SNR  5 dB | Joint alpha/M, model-aware LMMSE CSI + VQ      SE 1.515 goodput 1.154 SER 2.39e-01 outage 0.000 below-theta 0.941
+  SNR  5 dB | Joint alpha/M, perfect CSI (reference)         SE 1.518 goodput 1.193 SER 2.15e-01 outage 0.000 below-theta 0.918
+  SNR 10 dB | OFDM, fixed QPSK                               SE 1.511 goodput 1.349 SER 1.07e-01 outage 0.000 below-theta 0.000
+  SNR 10 dB | OFDM, adaptive M (DNN CSI)                     SE 1.557 goodput 1.395 SER 1.07e-01 outage 0.000 below-theta 0.684
+  SNR 10 dB | Joint alpha/M, conventional MMSE CSI (W/O DL)  SE 1.581 goodput 1.418 SER 1.08e-01 outage 0.000 below-theta 0.691
+  SNR 10 dB | Joint alpha/M, DNN CSI + VQ (proposed)         SE 1.584 goodput 1.421 SER 1.08e-01 outage 0.000 below-theta 0.682
+  SNR 10 dB | Joint alpha/M, model-aware LMMSE CSI + VQ      SE 1.584 goodput 1.421 SER 1.07e-01 outage 0.000 below-theta 0.688
+  SNR 10 dB | Joint alpha/M, perfect CSI (reference)         SE 1.616 goodput 1.472 SER 9.49e-02 outage 0.000 below-theta 0.635
+  SNR 15 dB | OFDM, fixed QPSK                               SE 1.511 goodput 1.448 SER 4.15e-02 outage 0.000 below-theta 0.000
+  SNR 15 dB | OFDM, adaptive M (DNN CSI)                     SE 1.863 goodput 1.796 SER 4.29e-02 outage 0.000 below-theta 0.395
+  SNR 15 dB | Joint alpha/M, conventional MMSE CSI (W/O DL)  SE 1.877 goodput 1.809 SER 4.40e-02 outage 0.000 below-theta 0.414
+  SNR 15 dB | Joint alpha/M, DNN CSI + VQ (proposed)         SE 1.918 goodput 1.850 SER 4.38e-02 outage 0.000 below-theta 0.391
+  SNR 15 dB | Joint alpha/M, model-aware LMMSE CSI + VQ      SE 1.921 goodput 1.853 SER 4.35e-02 outage 0.000 below-theta 0.386
+  SNR 15 dB | Joint alpha/M, perfect CSI (reference)         SE 2.000 goodput 1.942 SER 3.72e-02 outage 0.000 below-theta 0.351
+  SNR 20 dB | OFDM, fixed QPSK                               SE 1.511 goodput 1.487 SER 1.58e-02 outage 0.000 below-theta 0.000
+  SNR 20 dB | OFDM, adaptive M (DNN CSI)                     SE 2.290 goodput 2.262 SER 1.74e-02 outage 0.000 below-theta 0.208
+  SNR 20 dB | Joint alpha/M, conventional MMSE CSI (W/O DL)  SE 2.233 goodput 2.195 SER 2.09e-02 outage 0.000 below-theta 0.266
+  SNR 20 dB | Joint alpha/M, DNN CSI + VQ (proposed)         SE 2.417 goodput 2.384 SER 1.88e-02 outage 0.000 below-theta 0.198
+  SNR 20 dB | Joint alpha/M, model-aware LMMSE CSI + VQ      SE 2.428 goodput 2.396 SER 1.86e-02 outage 0.000 below-theta 0.193
+  SNR 20 dB | Joint alpha/M, perfect CSI (reference)         SE 2.516 goodput 2.490 SER 1.54e-02 outage 0.000 below-theta 0.170
+  SNR 25 dB | OFDM, fixed QPSK                               SE 1.511 goodput 1.504 SER 4.73e-03 outage 0.000 below-theta 0.000
+  SNR 25 dB | OFDM, adaptive M (DNN CSI)                     SE 2.620 goodput 2.610 SER 6.03e-03 outage 0.000 below-theta 0.096
+  SNR 25 dB | Joint alpha/M, conventional MMSE CSI (W/O DL)  SE 2.431 goodput 2.382 SER 1.90e-02 outage 0.000 below-theta 0.203
+  SNR 25 dB | Joint alpha/M, DNN CSI + VQ (proposed)         SE 2.844 goodput 2.829 SER 7.42e-03 outage 0.000 below-theta 0.086
+  SNR 25 dB | Joint alpha/M, model-aware LMMSE CSI + VQ      SE 2.883 goodput 2.867 SER 7.57e-03 outage 0.000 below-theta 0.080
+  SNR 25 dB | Joint alpha/M, perfect CSI (reference)         SE 2.951 goodput 2.941 SER 5.10e-03 outage 0.000 below-theta 0.068
+  SNR 30 dB | OFDM, fixed QPSK                               SE 1.511 goodput 1.509 SER 1.66e-03 outage 0.000 below-theta 0.000
+  SNR 30 dB | OFDM, adaptive M (DNN CSI)                     SE 2.804 goodput 2.800 SER 2.46e-03 outage 0.000 below-theta 0.049
+  SNR 30 dB | Joint alpha/M, conventional MMSE CSI (W/O DL)  SE 2.515 goodput 2.416 SER 3.43e-02 outage 0.000 below-theta 0.200
+  SNR 30 dB | Joint alpha/M, DNN CSI + VQ (proposed)         SE 3.091 goodput 3.083 SER 3.49e-03 outage 0.000 below-theta 0.038
+  SNR 30 dB | Joint alpha/M, model-aware LMMSE CSI + VQ      SE 3.150 goodput 3.141 SER 3.61e-03 outage 0.000 below-theta 0.031
+  SNR 30 dB | Joint alpha/M, perfect CSI (reference)         SE 3.177 goodput 3.173 SER 1.88e-03 outage 0.000 below-theta 0.024
+Done in 178.4 s. Results: /home/claude/p4/pkg/sefdm_adaptive/results

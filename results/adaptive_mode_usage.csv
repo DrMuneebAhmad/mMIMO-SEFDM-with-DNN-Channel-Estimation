@@ -1,0 +1,407 @@
+snr_db,scheme,alpha,modulation,fraction
+0,"OFDM, fixed QPSK",1,QPSK,1
+0,"OFDM, fixed QPSK",nan,outage,0
+0,"OFDM, adaptive M (DNN CSI)",1,QPSK,1
+0,"OFDM, adaptive M (DNN CSI)",1,8-QAM,0
+0,"OFDM, adaptive M (DNN CSI)",1,16-QAM,0
+0,"OFDM, adaptive M (DNN CSI)",nan,outage,0
+0,"Joint alpha/M, conventional MMSE CSI (W/O DL)",1,QPSK,1
+0,"Joint alpha/M, conventional MMSE CSI (W/O DL)",1,8-QAM,0
+0,"Joint alpha/M, conventional MMSE CSI (W/O DL)",1,16-QAM,0
+0,"Joint alpha/M, conventional MMSE CSI (W/O DL)",0.9,QPSK,0
+0,"Joint alpha/M, conventional MMSE CSI (W/O DL)",0.9,8-QAM,0
+0,"Joint alpha/M, conventional MMSE CSI (W/O DL)",0.9,16-QAM,0
+0,"Joint alpha/M, conventional MMSE CSI (W/O DL)",0.8,QPSK,0
+0,"Joint alpha/M, conventional MMSE CSI (W/O DL)",0.8,8-QAM,0
+0,"Joint alpha/M, conventional MMSE CSI (W/O DL)",0.8,16-QAM,0
+0,"Joint alpha/M, conventional MMSE CSI (W/O DL)",0.7,QPSK,0
+0,"Joint alpha/M, conventional MMSE CSI (W/O DL)",0.7,8-QAM,0
+0,"Joint alpha/M, conventional MMSE CSI (W/O DL)",0.7,16-QAM,0
+0,"Joint alpha/M, conventional MMSE CSI (W/O DL)",nan,outage,0
+0,"Joint alpha/M, DNN CSI + VQ (proposed)",1,QPSK,1
+0,"Joint alpha/M, DNN CSI + VQ (proposed)",1,8-QAM,0
+0,"Joint alpha/M, DNN CSI + VQ (proposed)",1,16-QAM,0
+0,"Joint alpha/M, DNN CSI + VQ (proposed)",0.9,QPSK,0
+0,"Joint alpha/M, DNN CSI + VQ (proposed)",0.9,8-QAM,0
+0,"Joint alpha/M, DNN CSI + VQ (proposed)",0.9,16-QAM,0
+0,"Joint alpha/M, DNN CSI + VQ (proposed)",0.8,QPSK,0
+0,"Joint alpha/M, DNN CSI + VQ (proposed)",0.8,8-QAM,0
+0,"Joint alpha/M, DNN CSI + VQ (proposed)",0.8,16-QAM,0
+0,"Joint alpha/M, DNN CSI + VQ (proposed)",0.7,QPSK,0
+0,"Joint alpha/M, DNN CSI + VQ (proposed)",0.7,8-QAM,0
+0,"Joint alpha/M, DNN CSI + VQ (proposed)",0.7,16-QAM,0
+0,"Joint alpha/M, DNN CSI + VQ (proposed)",nan,outage,0
+0,"Joint alpha/M, model-aware LMMSE CSI + VQ",1,QPSK,1
+0,"Joint alpha/M, model-aware LMMSE CSI + VQ",1,8-QAM,0
+0,"Joint alpha/M, model-aware LMMSE CSI + VQ",1,16-QAM,0
+0,"Joint alpha/M, model-aware LMMSE CSI + VQ",0.9,QPSK,0
+0,"Joint alpha/M, model-aware LMMSE CSI + VQ",0.9,8-QAM,0
+0,"Joint alpha/M, model-aware LMMSE CSI + VQ",0.9,16-QAM,0
+0,"Joint alpha/M, model-aware LMMSE CSI + VQ",0.8,QPSK,0
+0,"Joint alpha/M, model-aware LMMSE CSI + VQ",0.8,8-QAM,0
+0,"Joint alpha/M, model-aware LMMSE CSI + VQ",0.8,16-QAM,0
+0,"Joint alpha/M, model-aware LMMSE CSI + VQ",0.7,QPSK,0
+0,"Joint alpha/M, model-aware LMMSE CSI + VQ",0.7,8-QAM,0
+0,"Joint alpha/M, model-aware LMMSE CSI + VQ",0.7,16-QAM,0
+0,"Joint alpha/M, model-aware LMMSE CSI + VQ",nan,outage,0
+0,"Joint alpha/M, perfect CSI (reference)",1,QPSK,1
+0,"Joint alpha/M, perfect CSI (reference)",1,8-QAM,0
+0,"Joint alpha/M, perfect CSI (reference)",1,16-QAM,0
+0,"Joint alpha/M, perfect CSI (reference)",0.9,QPSK,0
+0,"Joint alpha/M, perfect CSI (reference)",0.9,8-QAM,0
+0,"Joint alpha/M, perfect CSI (reference)",0.9,16-QAM,0
+0,"Joint alpha/M, perfect CSI (reference)",0.8,QPSK,0
+0,"Joint alpha/M, perfect CSI (reference)",0.8,8-QAM,0
+0,"Joint alpha/M, perfect CSI (reference)",0.8,16-QAM,0
+0,"Joint alpha/M, perfect CSI (reference)",0.7,QPSK,0
+0,"Joint alpha/M, perfect CSI (reference)",0.7,8-QAM,0
+0,"Joint alpha/M, perfect CSI (reference)",0.7,16-QAM,0
+0,"Joint alpha/M, perfect CSI (reference)",nan,outage,0
+5,"OFDM, fixed QPSK",1,QPSK,1
+5,"OFDM, fixed QPSK",nan,outage,0
+5,"OFDM, adaptive M (DNN CSI)",1,QPSK,0.9995
+5,"OFDM, adaptive M (DNN CSI)",1,8-QAM,0.0005
+5,"OFDM, adaptive M (DNN CSI)",1,16-QAM,0
+5,"OFDM, adaptive M (DNN CSI)",nan,outage,0
+5,"Joint alpha/M, conventional MMSE CSI (W/O DL)",1,QPSK,0.97825
+5,"Joint alpha/M, conventional MMSE CSI (W/O DL)",1,8-QAM,0.0005
+5,"Joint alpha/M, conventional MMSE CSI (W/O DL)",1,16-QAM,0
+5,"Joint alpha/M, conventional MMSE CSI (W/O DL)",0.9,QPSK,0.02125
+5,"Joint alpha/M, conventional MMSE CSI (W/O DL)",0.9,8-QAM,0
+5,"Joint alpha/M, conventional MMSE CSI (W/O DL)",0.9,16-QAM,0
+5,"Joint alpha/M, conventional MMSE CSI (W/O DL)",0.8,QPSK,0
+5,"Joint alpha/M, conventional MMSE CSI (W/O DL)",0.8,8-QAM,0
+5,"Joint alpha/M, conventional MMSE CSI (W/O DL)",0.8,16-QAM,0
+5,"Joint alpha/M, conventional MMSE CSI (W/O DL)",0.7,QPSK,0
+5,"Joint alpha/M, conventional MMSE CSI (W/O DL)",0.7,8-QAM,0
+5,"Joint alpha/M, conventional MMSE CSI (W/O DL)",0.7,16-QAM,0
+5,"Joint alpha/M, conventional MMSE CSI (W/O DL)",nan,outage,0
+5,"Joint alpha/M, DNN CSI + VQ (proposed)",1,QPSK,0.9755
+5,"Joint alpha/M, DNN CSI + VQ (proposed)",1,8-QAM,0.0005
+5,"Joint alpha/M, DNN CSI + VQ (proposed)",1,16-QAM,0
+5,"Joint alpha/M, DNN CSI + VQ (proposed)",0.9,QPSK,0.024
+5,"Joint alpha/M, DNN CSI + VQ (proposed)",0.9,8-QAM,0
+5,"Joint alpha/M, DNN CSI + VQ (proposed)",0.9,16-QAM,0
+5,"Joint alpha/M, DNN CSI + VQ (proposed)",0.8,QPSK,0
+5,"Joint alpha/M, DNN CSI + VQ (proposed)",0.8,8-QAM,0
+5,"Joint alpha/M, DNN CSI + VQ (proposed)",0.8,16-QAM,0
+5,"Joint alpha/M, DNN CSI + VQ (proposed)",0.7,QPSK,0
+5,"Joint alpha/M, DNN CSI + VQ (proposed)",0.7,8-QAM,0
+5,"Joint alpha/M, DNN CSI + VQ (proposed)",0.7,16-QAM,0
+5,"Joint alpha/M, DNN CSI + VQ (proposed)",nan,outage,0
+5,"Joint alpha/M, model-aware LMMSE CSI + VQ",1,QPSK,0.9785
+5,"Joint alpha/M, model-aware LMMSE CSI + VQ",1,8-QAM,0.0005
+5,"Joint alpha/M, model-aware LMMSE CSI + VQ",1,16-QAM,0
+5,"Joint alpha/M, model-aware LMMSE CSI + VQ",0.9,QPSK,0.021
+5,"Joint alpha/M, model-aware LMMSE CSI + VQ",0.9,8-QAM,0
+5,"Joint alpha/M, model-aware LMMSE CSI + VQ",0.9,16-QAM,0
+5,"Joint alpha/M, model-aware LMMSE CSI + VQ",0.8,QPSK,0
+5,"Joint alpha/M, model-aware LMMSE CSI + VQ",0.8,8-QAM,0
+5,"Joint alpha/M, model-aware LMMSE CSI + VQ",0.8,16-QAM,0
+5,"Joint alpha/M, model-aware LMMSE CSI + VQ",0.7,QPSK,0
+5,"Joint alpha/M, model-aware LMMSE CSI + VQ",0.7,8-QAM,0
+5,"Joint alpha/M, model-aware LMMSE CSI + VQ",0.7,16-QAM,0
+5,"Joint alpha/M, model-aware LMMSE CSI + VQ",nan,outage,0
+5,"Joint alpha/M, perfect CSI (reference)",1,QPSK,0.9615
+5,"Joint alpha/M, perfect CSI (reference)",1,8-QAM,0.00175
+5,"Joint alpha/M, perfect CSI (reference)",1,16-QAM,0
+5,"Joint alpha/M, perfect CSI (reference)",0.9,QPSK,0.03675
+5,"Joint alpha/M, perfect CSI (reference)",0.9,8-QAM,0
+5,"Joint alpha/M, perfect CSI (reference)",0.9,16-QAM,0
+5,"Joint alpha/M, perfect CSI (reference)",0.8,QPSK,0
+5,"Joint alpha/M, perfect CSI (reference)",0.8,8-QAM,0
+5,"Joint alpha/M, perfect CSI (reference)",0.8,16-QAM,0
+5,"Joint alpha/M, perfect CSI (reference)",0.7,QPSK,0
+5,"Joint alpha/M, perfect CSI (reference)",0.7,8-QAM,0
+5,"Joint alpha/M, perfect CSI (reference)",0.7,16-QAM,0
+5,"Joint alpha/M, perfect CSI (reference)",nan,outage,0
+10,"OFDM, fixed QPSK",1,QPSK,1
+10,"OFDM, fixed QPSK",nan,outage,0
+10,"OFDM, adaptive M (DNN CSI)",1,QPSK,0.9455
+10,"OFDM, adaptive M (DNN CSI)",1,8-QAM,0.04775
+10,"OFDM, adaptive M (DNN CSI)",1,16-QAM,0.00675
+10,"OFDM, adaptive M (DNN CSI)",nan,outage,0
+10,"Joint alpha/M, conventional MMSE CSI (W/O DL)",1,QPSK,0.78275
+10,"Joint alpha/M, conventional MMSE CSI (W/O DL)",1,8-QAM,0.043
+10,"Joint alpha/M, conventional MMSE CSI (W/O DL)",1,16-QAM,0.00725
+10,"Joint alpha/M, conventional MMSE CSI (W/O DL)",0.9,QPSK,0.16675
+10,"Joint alpha/M, conventional MMSE CSI (W/O DL)",0.9,8-QAM,0.00025
+10,"Joint alpha/M, conventional MMSE CSI (W/O DL)",0.9,16-QAM,0
+10,"Joint alpha/M, conventional MMSE CSI (W/O DL)",0.8,QPSK,0
+10,"Joint alpha/M, conventional MMSE CSI (W/O DL)",0.8,8-QAM,0
+10,"Joint alpha/M, conventional MMSE CSI (W/O DL)",0.8,16-QAM,0
+10,"Joint alpha/M, conventional MMSE CSI (W/O DL)",0.7,QPSK,0
+10,"Joint alpha/M, conventional MMSE CSI (W/O DL)",0.7,8-QAM,0
+10,"Joint alpha/M, conventional MMSE CSI (W/O DL)",0.7,16-QAM,0
+10,"Joint alpha/M, conventional MMSE CSI (W/O DL)",nan,outage,0
+10,"Joint alpha/M, DNN CSI + VQ (proposed)",1,QPSK,0.77275
+10,"Joint alpha/M, DNN CSI + VQ (proposed)",1,8-QAM,0.0465
+10,"Joint alpha/M, DNN CSI + VQ (proposed)",1,16-QAM,0.00725
+10,"Joint alpha/M, DNN CSI + VQ (proposed)",0.9,QPSK,0.1735
+10,"Joint alpha/M, DNN CSI + VQ (proposed)",0.9,8-QAM,0
+10,"Joint alpha/M, DNN CSI + VQ (proposed)",0.9,16-QAM,0
+10,"Joint alpha/M, DNN CSI + VQ (proposed)",0.8,QPSK,0
+10,"Joint alpha/M, DNN CSI + VQ (proposed)",0.8,8-QAM,0
+10,"Joint alpha/M, DNN CSI + VQ (proposed)",0.8,16-QAM,0
+10,"Joint alpha/M, DNN CSI + VQ (proposed)",0.7,QPSK,0
+10,"Joint alpha/M, DNN CSI + VQ (proposed)",0.7,8-QAM,0
+10,"Joint alpha/M, DNN CSI + VQ (proposed)",0.7,16-QAM,0
+10,"Joint alpha/M, DNN CSI + VQ (proposed)",nan,outage,0
+10,"Joint alpha/M, model-aware LMMSE CSI + VQ",1,QPSK,0.7785
+10,"Joint alpha/M, model-aware LMMSE CSI + VQ",1,8-QAM,0.044
+10,"Joint alpha/M, model-aware LMMSE CSI + VQ",1,16-QAM,0.0085
+10,"Joint alpha/M, model-aware LMMSE CSI + VQ",0.9,QPSK,0.16875
+10,"Joint alpha/M, model-aware LMMSE CSI + VQ",0.9,8-QAM,0.00025
+10,"Joint alpha/M, model-aware LMMSE CSI + VQ",0.9,16-QAM,0
+10,"Joint alpha/M, model-aware LMMSE CSI + VQ",0.8,QPSK,0
+10,"Joint alpha/M, model-aware LMMSE CSI + VQ",0.8,8-QAM,0
+10,"Joint alpha/M, model-aware LMMSE CSI + VQ",0.8,16-QAM,0
+10,"Joint alpha/M, model-aware LMMSE CSI + VQ",0.7,QPSK,0
+10,"Joint alpha/M, model-aware LMMSE CSI + VQ",0.7,8-QAM,0
+10,"Joint alpha/M, model-aware LMMSE CSI + VQ",0.7,16-QAM,0
+10,"Joint alpha/M, model-aware LMMSE CSI + VQ",nan,outage,0
+10,"Joint alpha/M, perfect CSI (reference)",1,QPSK,0.71875
+10,"Joint alpha/M, perfect CSI (reference)",1,8-QAM,0.0635
+10,"Joint alpha/M, perfect CSI (reference)",1,16-QAM,0.01525
+10,"Joint alpha/M, perfect CSI (reference)",0.9,QPSK,0.20025
+10,"Joint alpha/M, perfect CSI (reference)",0.9,8-QAM,0.00175
+10,"Joint alpha/M, perfect CSI (reference)",0.9,16-QAM,0.0005
+10,"Joint alpha/M, perfect CSI (reference)",0.8,QPSK,0
+10,"Joint alpha/M, perfect CSI (reference)",0.8,8-QAM,0
+10,"Joint alpha/M, perfect CSI (reference)",0.8,16-QAM,0
+10,"Joint alpha/M, perfect CSI (reference)",0.7,QPSK,0
+10,"Joint alpha/M, perfect CSI (reference)",0.7,8-QAM,0
+10,"Joint alpha/M, perfect CSI (reference)",0.7,16-QAM,0
+10,"Joint alpha/M, perfect CSI (reference)",nan,outage,0
+15,"OFDM, fixed QPSK",1,QPSK,1
+15,"OFDM, fixed QPSK",nan,outage,0
+15,"OFDM, adaptive M (DNN CSI)",1,QPSK,0.69725
+15,"OFDM, adaptive M (DNN CSI)",1,8-QAM,0.1405
+15,"OFDM, adaptive M (DNN CSI)",1,16-QAM,0.16225
+15,"OFDM, adaptive M (DNN CSI)",nan,outage,0
+15,"Joint alpha/M, conventional MMSE CSI (W/O DL)",1,QPSK,0.46975
+15,"Joint alpha/M, conventional MMSE CSI (W/O DL)",1,8-QAM,0.12275
+15,"Joint alpha/M, conventional MMSE CSI (W/O DL)",1,16-QAM,0.10475
+15,"Joint alpha/M, conventional MMSE CSI (W/O DL)",0.9,QPSK,0.2535
+15,"Joint alpha/M, conventional MMSE CSI (W/O DL)",0.9,8-QAM,0.016
+15,"Joint alpha/M, conventional MMSE CSI (W/O DL)",0.9,16-QAM,0.0325
+15,"Joint alpha/M, conventional MMSE CSI (W/O DL)",0.8,QPSK,0.00075
+15,"Joint alpha/M, conventional MMSE CSI (W/O DL)",0.8,8-QAM,0
+15,"Joint alpha/M, conventional MMSE CSI (W/O DL)",0.8,16-QAM,0
+15,"Joint alpha/M, conventional MMSE CSI (W/O DL)",0.7,QPSK,0
+15,"Joint alpha/M, conventional MMSE CSI (W/O DL)",0.7,8-QAM,0
+15,"Joint alpha/M, conventional MMSE CSI (W/O DL)",0.7,16-QAM,0
+15,"Joint alpha/M, conventional MMSE CSI (W/O DL)",nan,outage,0
+15,"Joint alpha/M, DNN CSI + VQ (proposed)",1,QPSK,0.44525
+15,"Joint alpha/M, DNN CSI + VQ (proposed)",1,8-QAM,0.12675
+15,"Joint alpha/M, DNN CSI + VQ (proposed)",1,16-QAM,0.1235
+15,"Joint alpha/M, DNN CSI + VQ (proposed)",0.9,QPSK,0.25125
+15,"Joint alpha/M, DNN CSI + VQ (proposed)",0.9,8-QAM,0.0135
+15,"Joint alpha/M, DNN CSI + VQ (proposed)",0.9,16-QAM,0.0395
+15,"Joint alpha/M, DNN CSI + VQ (proposed)",0.8,QPSK,0.00025
+15,"Joint alpha/M, DNN CSI + VQ (proposed)",0.8,8-QAM,0
+15,"Joint alpha/M, DNN CSI + VQ (proposed)",0.8,16-QAM,0
+15,"Joint alpha/M, DNN CSI + VQ (proposed)",0.7,QPSK,0
+15,"Joint alpha/M, DNN CSI + VQ (proposed)",0.7,8-QAM,0
+15,"Joint alpha/M, DNN CSI + VQ (proposed)",0.7,16-QAM,0
+15,"Joint alpha/M, DNN CSI + VQ (proposed)",nan,outage,0
+15,"Joint alpha/M, model-aware LMMSE CSI + VQ",1,QPSK,0.444
+15,"Joint alpha/M, model-aware LMMSE CSI + VQ",1,8-QAM,0.12575
+15,"Joint alpha/M, model-aware LMMSE CSI + VQ",1,16-QAM,0.12575
+15,"Joint alpha/M, model-aware LMMSE CSI + VQ",0.9,QPSK,0.251
+15,"Joint alpha/M, model-aware LMMSE CSI + VQ",0.9,8-QAM,0.0135
+15,"Joint alpha/M, model-aware LMMSE CSI + VQ",0.9,16-QAM,0.03925
+15,"Joint alpha/M, model-aware LMMSE CSI + VQ",0.8,QPSK,0.00075
+15,"Joint alpha/M, model-aware LMMSE CSI + VQ",0.8,8-QAM,0
+15,"Joint alpha/M, model-aware LMMSE CSI + VQ",0.8,16-QAM,0
+15,"Joint alpha/M, model-aware LMMSE CSI + VQ",0.7,QPSK,0
+15,"Joint alpha/M, model-aware LMMSE CSI + VQ",0.7,8-QAM,0
+15,"Joint alpha/M, model-aware LMMSE CSI + VQ",0.7,16-QAM,0
+15,"Joint alpha/M, model-aware LMMSE CSI + VQ",nan,outage,0
+15,"Joint alpha/M, perfect CSI (reference)",1,QPSK,0.3905
+15,"Joint alpha/M, perfect CSI (reference)",1,8-QAM,0.12725
+15,"Joint alpha/M, perfect CSI (reference)",1,16-QAM,0.13625
+15,"Joint alpha/M, perfect CSI (reference)",0.9,QPSK,0.2545
+15,"Joint alpha/M, perfect CSI (reference)",0.9,8-QAM,0.022
+15,"Joint alpha/M, perfect CSI (reference)",0.9,16-QAM,0.06875
+15,"Joint alpha/M, perfect CSI (reference)",0.8,QPSK,0.00075
+15,"Joint alpha/M, perfect CSI (reference)",0.8,8-QAM,0
+15,"Joint alpha/M, perfect CSI (reference)",0.8,16-QAM,0
+15,"Joint alpha/M, perfect CSI (reference)",0.7,QPSK,0
+15,"Joint alpha/M, perfect CSI (reference)",0.7,8-QAM,0
+15,"Joint alpha/M, perfect CSI (reference)",0.7,16-QAM,0
+15,"Joint alpha/M, perfect CSI (reference)",nan,outage,0
+20,"OFDM, fixed QPSK",1,QPSK,1
+20,"OFDM, fixed QPSK",nan,outage,0
+20,"OFDM, adaptive M (DNN CSI)",1,QPSK,0.41425
+20,"OFDM, adaptive M (DNN CSI)",1,8-QAM,0.141
+20,"OFDM, adaptive M (DNN CSI)",1,16-QAM,0.44475
+20,"OFDM, adaptive M (DNN CSI)",nan,outage,0
+20,"Joint alpha/M, conventional MMSE CSI (W/O DL)",1,QPSK,0.29325
+20,"Joint alpha/M, conventional MMSE CSI (W/O DL)",1,8-QAM,0.10075
+20,"Joint alpha/M, conventional MMSE CSI (W/O DL)",1,16-QAM,0.1515
+20,"Joint alpha/M, conventional MMSE CSI (W/O DL)",0.9,QPSK,0.22175
+20,"Joint alpha/M, conventional MMSE CSI (W/O DL)",0.9,8-QAM,0.04475
+20,"Joint alpha/M, conventional MMSE CSI (W/O DL)",0.9,16-QAM,0.1845
+20,"Joint alpha/M, conventional MMSE CSI (W/O DL)",0.8,QPSK,0.0035
+20,"Joint alpha/M, conventional MMSE CSI (W/O DL)",0.8,8-QAM,0
+20,"Joint alpha/M, conventional MMSE CSI (W/O DL)",0.8,16-QAM,0
+20,"Joint alpha/M, conventional MMSE CSI (W/O DL)",0.7,QPSK,0
+20,"Joint alpha/M, conventional MMSE CSI (W/O DL)",0.7,8-QAM,0
+20,"Joint alpha/M, conventional MMSE CSI (W/O DL)",0.7,16-QAM,0
+20,"Joint alpha/M, conventional MMSE CSI (W/O DL)",nan,outage,0
+20,"Joint alpha/M, DNN CSI + VQ (proposed)",1,QPSK,0.21475
+20,"Joint alpha/M, DNN CSI + VQ (proposed)",1,8-QAM,0.09575
+20,"Joint alpha/M, DNN CSI + VQ (proposed)",1,16-QAM,0.1795
+20,"Joint alpha/M, DNN CSI + VQ (proposed)",0.9,QPSK,0.19325
+20,"Joint alpha/M, DNN CSI + VQ (proposed)",0.9,8-QAM,0.046
+20,"Joint alpha/M, DNN CSI + VQ (proposed)",0.9,16-QAM,0.2655
+20,"Joint alpha/M, DNN CSI + VQ (proposed)",0.8,QPSK,0.00525
+20,"Joint alpha/M, DNN CSI + VQ (proposed)",0.8,8-QAM,0
+20,"Joint alpha/M, DNN CSI + VQ (proposed)",0.8,16-QAM,0
+20,"Joint alpha/M, DNN CSI + VQ (proposed)",0.7,QPSK,0
+20,"Joint alpha/M, DNN CSI + VQ (proposed)",0.7,8-QAM,0
+20,"Joint alpha/M, DNN CSI + VQ (proposed)",0.7,16-QAM,0
+20,"Joint alpha/M, DNN CSI + VQ (proposed)",nan,outage,0
+20,"Joint alpha/M, model-aware LMMSE CSI + VQ",1,QPSK,0.208
+20,"Joint alpha/M, model-aware LMMSE CSI + VQ",1,8-QAM,0.09075
+20,"Joint alpha/M, model-aware LMMSE CSI + VQ",1,16-QAM,0.178
+20,"Joint alpha/M, model-aware LMMSE CSI + VQ",0.9,QPSK,0.198
+20,"Joint alpha/M, model-aware LMMSE CSI + VQ",0.9,8-QAM,0.04475
+20,"Joint alpha/M, model-aware LMMSE CSI + VQ",0.9,16-QAM,0.2755
+20,"Joint alpha/M, model-aware LMMSE CSI + VQ",0.8,QPSK,0.005
+20,"Joint alpha/M, model-aware LMMSE CSI + VQ",0.8,8-QAM,0
+20,"Joint alpha/M, model-aware LMMSE CSI + VQ",0.8,16-QAM,0
+20,"Joint alpha/M, model-aware LMMSE CSI + VQ",0.7,QPSK,0
+20,"Joint alpha/M, model-aware LMMSE CSI + VQ",0.7,8-QAM,0
+20,"Joint alpha/M, model-aware LMMSE CSI + VQ",0.7,16-QAM,0
+20,"Joint alpha/M, model-aware LMMSE CSI + VQ",nan,outage,0
+20,"Joint alpha/M, perfect CSI (reference)",1,QPSK,0.17825
+20,"Joint alpha/M, perfect CSI (reference)",1,8-QAM,0.076
+20,"Joint alpha/M, perfect CSI (reference)",1,16-QAM,0.15175
+20,"Joint alpha/M, perfect CSI (reference)",0.9,QPSK,0.18225
+20,"Joint alpha/M, perfect CSI (reference)",0.9,8-QAM,0.05325
+20,"Joint alpha/M, perfect CSI (reference)",0.9,16-QAM,0.34725
+20,"Joint alpha/M, perfect CSI (reference)",0.8,QPSK,0.01125
+20,"Joint alpha/M, perfect CSI (reference)",0.8,8-QAM,0
+20,"Joint alpha/M, perfect CSI (reference)",0.8,16-QAM,0
+20,"Joint alpha/M, perfect CSI (reference)",0.7,QPSK,0
+20,"Joint alpha/M, perfect CSI (reference)",0.7,8-QAM,0
+20,"Joint alpha/M, perfect CSI (reference)",0.7,16-QAM,0
+20,"Joint alpha/M, perfect CSI (reference)",nan,outage,0
+25,"OFDM, fixed QPSK",1,QPSK,1
+25,"OFDM, fixed QPSK",nan,outage,0
+25,"OFDM, adaptive M (DNN CSI)",1,QPSK,0.21775
+25,"OFDM, adaptive M (DNN CSI)",1,8-QAM,0.0965
+25,"OFDM, adaptive M (DNN CSI)",1,16-QAM,0.68575
+25,"OFDM, adaptive M (DNN CSI)",nan,outage,0
+25,"Joint alpha/M, conventional MMSE CSI (W/O DL)",1,QPSK,0.2225
+25,"Joint alpha/M, conventional MMSE CSI (W/O DL)",1,8-QAM,0.068
+25,"Joint alpha/M, conventional MMSE CSI (W/O DL)",1,16-QAM,0.09725
+25,"Joint alpha/M, conventional MMSE CSI (W/O DL)",0.9,QPSK,0.195
+25,"Joint alpha/M, conventional MMSE CSI (W/O DL)",0.9,8-QAM,0.0565
+25,"Joint alpha/M, conventional MMSE CSI (W/O DL)",0.9,16-QAM,0.3455
+25,"Joint alpha/M, conventional MMSE CSI (W/O DL)",0.8,QPSK,0.01525
+25,"Joint alpha/M, conventional MMSE CSI (W/O DL)",0.8,8-QAM,0
+25,"Joint alpha/M, conventional MMSE CSI (W/O DL)",0.8,16-QAM,0
+25,"Joint alpha/M, conventional MMSE CSI (W/O DL)",0.7,QPSK,0
+25,"Joint alpha/M, conventional MMSE CSI (W/O DL)",0.7,8-QAM,0
+25,"Joint alpha/M, conventional MMSE CSI (W/O DL)",0.7,16-QAM,0
+25,"Joint alpha/M, conventional MMSE CSI (W/O DL)",nan,outage,0
+25,"Joint alpha/M, DNN CSI + VQ (proposed)",1,QPSK,0.09075
+25,"Joint alpha/M, DNN CSI + VQ (proposed)",1,8-QAM,0.042
+25,"Joint alpha/M, DNN CSI + VQ (proposed)",1,16-QAM,0.0875
+25,"Joint alpha/M, DNN CSI + VQ (proposed)",0.9,QPSK,0.1045
+25,"Joint alpha/M, DNN CSI + VQ (proposed)",0.9,8-QAM,0.063
+25,"Joint alpha/M, DNN CSI + VQ (proposed)",0.9,16-QAM,0.5945
+25,"Joint alpha/M, DNN CSI + VQ (proposed)",0.8,QPSK,0.01775
+25,"Joint alpha/M, DNN CSI + VQ (proposed)",0.8,8-QAM,0
+25,"Joint alpha/M, DNN CSI + VQ (proposed)",0.8,16-QAM,0
+25,"Joint alpha/M, DNN CSI + VQ (proposed)",0.7,QPSK,0
+25,"Joint alpha/M, DNN CSI + VQ (proposed)",0.7,8-QAM,0
+25,"Joint alpha/M, DNN CSI + VQ (proposed)",0.7,16-QAM,0
+25,"Joint alpha/M, DNN CSI + VQ (proposed)",nan,outage,0
+25,"Joint alpha/M, model-aware LMMSE CSI + VQ",1,QPSK,0.08275
+25,"Joint alpha/M, model-aware LMMSE CSI + VQ",1,8-QAM,0.0335
+25,"Joint alpha/M, model-aware LMMSE CSI + VQ",1,16-QAM,0.078
+25,"Joint alpha/M, model-aware LMMSE CSI + VQ",0.9,QPSK,0.09375
+25,"Joint alpha/M, model-aware LMMSE CSI + VQ",0.9,8-QAM,0.05875
+25,"Joint alpha/M, model-aware LMMSE CSI + VQ",0.9,16-QAM,0.629
+25,"Joint alpha/M, model-aware LMMSE CSI + VQ",0.8,QPSK,0.02425
+25,"Joint alpha/M, model-aware LMMSE CSI + VQ",0.8,8-QAM,0
+25,"Joint alpha/M, model-aware LMMSE CSI + VQ",0.8,16-QAM,0
+25,"Joint alpha/M, model-aware LMMSE CSI + VQ",0.7,QPSK,0
+25,"Joint alpha/M, model-aware LMMSE CSI + VQ",0.7,8-QAM,0
+25,"Joint alpha/M, model-aware LMMSE CSI + VQ",0.7,16-QAM,0
+25,"Joint alpha/M, model-aware LMMSE CSI + VQ",nan,outage,0
+25,"Joint alpha/M, perfect CSI (reference)",1,QPSK,0.06925
+25,"Joint alpha/M, perfect CSI (reference)",1,8-QAM,0.0245
+25,"Joint alpha/M, perfect CSI (reference)",1,16-QAM,0.06575
+25,"Joint alpha/M, perfect CSI (reference)",0.9,QPSK,0.077
+25,"Joint alpha/M, perfect CSI (reference)",0.9,8-QAM,0.05775
+25,"Joint alpha/M, perfect CSI (reference)",0.9,16-QAM,0.6825
+25,"Joint alpha/M, perfect CSI (reference)",0.8,QPSK,0.02325
+25,"Joint alpha/M, perfect CSI (reference)",0.8,8-QAM,0
+25,"Joint alpha/M, perfect CSI (reference)",0.8,16-QAM,0
+25,"Joint alpha/M, perfect CSI (reference)",0.7,QPSK,0
+25,"Joint alpha/M, perfect CSI (reference)",0.7,8-QAM,0
+25,"Joint alpha/M, perfect CSI (reference)",0.7,16-QAM,0
+25,"Joint alpha/M, perfect CSI (reference)",nan,outage,0
+30,"OFDM, fixed QPSK",1,QPSK,1
+30,"OFDM, fixed QPSK",nan,outage,0
+30,"OFDM, adaptive M (DNN CSI)",1,QPSK,0.1185
+30,"OFDM, adaptive M (DNN CSI)",1,8-QAM,0.0515
+30,"OFDM, adaptive M (DNN CSI)",1,16-QAM,0.83
+30,"OFDM, adaptive M (DNN CSI)",nan,outage,0
+30,"Joint alpha/M, conventional MMSE CSI (W/O DL)",1,QPSK,0.2115
+30,"Joint alpha/M, conventional MMSE CSI (W/O DL)",1,8-QAM,0.05075
+30,"Joint alpha/M, conventional MMSE CSI (W/O DL)",1,16-QAM,0.05975
+30,"Joint alpha/M, conventional MMSE CSI (W/O DL)",0.9,QPSK,0.16775
+30,"Joint alpha/M, conventional MMSE CSI (W/O DL)",0.9,8-QAM,0.07275
+30,"Joint alpha/M, conventional MMSE CSI (W/O DL)",0.9,16-QAM,0.4235
+30,"Joint alpha/M, conventional MMSE CSI (W/O DL)",0.8,QPSK,0.014
+30,"Joint alpha/M, conventional MMSE CSI (W/O DL)",0.8,8-QAM,0
+30,"Joint alpha/M, conventional MMSE CSI (W/O DL)",0.8,16-QAM,0
+30,"Joint alpha/M, conventional MMSE CSI (W/O DL)",0.7,QPSK,0
+30,"Joint alpha/M, conventional MMSE CSI (W/O DL)",0.7,8-QAM,0
+30,"Joint alpha/M, conventional MMSE CSI (W/O DL)",0.7,16-QAM,0
+30,"Joint alpha/M, conventional MMSE CSI (W/O DL)",nan,outage,0
+30,"Joint alpha/M, DNN CSI + VQ (proposed)",1,QPSK,0.03825
+30,"Joint alpha/M, DNN CSI + VQ (proposed)",1,8-QAM,0.0115
+30,"Joint alpha/M, DNN CSI + VQ (proposed)",1,16-QAM,0.031
+30,"Joint alpha/M, DNN CSI + VQ (proposed)",0.9,QPSK,0.0415
+30,"Joint alpha/M, DNN CSI + VQ (proposed)",0.9,8-QAM,0.04625
+30,"Joint alpha/M, DNN CSI + VQ (proposed)",0.9,16-QAM,0.8015
+30,"Joint alpha/M, DNN CSI + VQ (proposed)",0.8,QPSK,0.03
+30,"Joint alpha/M, DNN CSI + VQ (proposed)",0.8,8-QAM,0
+30,"Joint alpha/M, DNN CSI + VQ (proposed)",0.8,16-QAM,0
+30,"Joint alpha/M, DNN CSI + VQ (proposed)",0.7,QPSK,0
+30,"Joint alpha/M, DNN CSI + VQ (proposed)",0.7,8-QAM,0
+30,"Joint alpha/M, DNN CSI + VQ (proposed)",0.7,16-QAM,0
+30,"Joint alpha/M, DNN CSI + VQ (proposed)",nan,outage,0
+30,"Joint alpha/M, model-aware LMMSE CSI + VQ",1,QPSK,0.03125
+30,"Joint alpha/M, model-aware LMMSE CSI + VQ",1,8-QAM,0.00475
+30,"Joint alpha/M, model-aware LMMSE CSI + VQ",1,16-QAM,0.01625
+30,"Joint alpha/M, model-aware LMMSE CSI + VQ",0.9,QPSK,0.0285
+30,"Joint alpha/M, model-aware LMMSE CSI + VQ",0.9,8-QAM,0.03975
+30,"Joint alpha/M, model-aware LMMSE CSI + VQ",0.9,16-QAM,0.854
+30,"Joint alpha/M, model-aware LMMSE CSI + VQ",0.8,QPSK,0.02525
+30,"Joint alpha/M, model-aware LMMSE CSI + VQ",0.8,8-QAM,0
+30,"Joint alpha/M, model-aware LMMSE CSI + VQ",0.8,16-QAM,0.00025
+30,"Joint alpha/M, model-aware LMMSE CSI + VQ",0.7,QPSK,0
+30,"Joint alpha/M, model-aware LMMSE CSI + VQ",0.7,8-QAM,0
+30,"Joint alpha/M, model-aware LMMSE CSI + VQ",0.7,16-QAM,0
+30,"Joint alpha/M, model-aware LMMSE CSI + VQ",nan,outage,0
+30,"Joint alpha/M, perfect CSI (reference)",1,QPSK,0.02375
+30,"Joint alpha/M, perfect CSI (reference)",1,8-QAM,0.003
+30,"Joint alpha/M, perfect CSI (reference)",1,16-QAM,0.01325
+30,"Joint alpha/M, perfect CSI (reference)",0.9,QPSK,0.0235
+30,"Joint alpha/M, perfect CSI (reference)",0.9,8-QAM,0.03975
+30,"Joint alpha/M, perfect CSI (reference)",0.9,16-QAM,0.86925
+30,"Joint alpha/M, perfect CSI (reference)",0.8,QPSK,0.02475
+30,"Joint alpha/M, perfect CSI (reference)",0.8,8-QAM,0
+30,"Joint alpha/M, perfect CSI (reference)",0.8,16-QAM,0.00275
+30,"Joint alpha/M, perfect CSI (reference)",0.7,QPSK,0
+30,"Joint alpha/M, perfect CSI (reference)",0.7,8-QAM,0
+30,"Joint alpha/M, perfect CSI (reference)",0.7,16-QAM,0
+30,"Joint alpha/M, perfect CSI (reference)",nan,outage,0
